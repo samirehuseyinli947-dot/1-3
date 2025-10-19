@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int x;
+    int y; 
+    int z;
+    cout << " x-i daxil edin ";
+    cin >> x;
+    cout << " y-i daxil edin ";
+    cin >> y;
+    cout << " z-i daxil edin ";
+    cin >> z;
+    if(x>y & x>z){
+        cout << x;
+    }
+    else if (y>x & y>z){
+        cout << y;
+    }
+    else if (z>x & z>y){
+        cout << z;
+    }
+   }
